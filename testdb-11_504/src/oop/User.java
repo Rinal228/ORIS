@@ -12,6 +12,10 @@ public class User {
         this.surname = surname;
         this.age = age;
     }
+    public String toString() {
+
+        return id + " " + name + " " + " " + surname + " " + age;
+    }
 
     public Long getId() {
         return id;
