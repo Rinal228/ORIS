@@ -1,0 +1,13 @@
+[33mc823ab0[m[33m ([m[1;36mHEAD[m[33m)[m HEAD@{0}: pull --rebase origin master (pick): 18/09 final testdb
+[33m6794798[m HEAD@{1}: pull --rebase origin master (pick): 12/09 java reflection
+[33m58f9471[m HEAD@{2}: pull --rebase origin master (pick): 12.09 base java
+[33m520800e[m HEAD@{3}: pull --rebase origin master (pick): testdb_11-504
+[33m0290117[m[33m ([m[1;31morigin/master[m[33m)[m HEAD@{4}: pull --rebase origin master (start): checkout 02901174783b3896d98ee97e95c1171f39c3581a
+[33m38d0897[m[33m ([m[1;32mmain[m[33m)[m HEAD@{5}: rebase (finish): returning to refs/heads/main
+[33m38d0897[m[33m ([m[1;32mmain[m[33m)[m HEAD@{6}: commit: Done homework_5
+[33m4f47d66[m HEAD@{7}: commit: Done homework_5
+[33maabfac1[m HEAD@{8}: commit: Done homework_5
+[33m958ab4e[m HEAD@{9}: commit: Done homework_5
+[33mfa15cdc[m HEAD@{10}: pull --rebase origin main (start): checkout fa15cdc32421ea132c505f3206d86f322c16008b
+[33m76870ef[m[33m ([m[1;31morigin/main[m[33m, [m[1;31morigin/HEAD[m[33m)[m HEAD@{11}: commit: Done homework_5
+[33me2e74e2[m HEAD@{12}: clone: from https://github.com/Barkov-itis/11-504.git
