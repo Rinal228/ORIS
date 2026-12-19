@@ -33,7 +33,6 @@ public class Server {
         }
 
     }
-
     public void closeServerSocket(){
         try{
             if (serverSocket != null){
@@ -43,7 +42,6 @@ public class Server {
             e.printStackTrace();
         }
     }
-
     public static void main(String[] args) throws IOException {
 
         ServerSocket serverSocket = new ServerSocket(1235);
